@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
+}
+
+.drawer {
+    display: none;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E6D8C1;
+    font-family: 'Shantell Sans', serif;
+    text-align: center;
+    color: #8e9680;
+    padding: 6px 20px 6px 170px;
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #A37C76;
+    color: white;
+    border-right: 4px solid #b8918c;
+    padding: 24px 14px;
+    text-align: center;
+}
+
+aside h2 {
+    margin: 0 0 12px;
+}
+
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+aside a:hover {
+    background-color: #b8918c;
+}
