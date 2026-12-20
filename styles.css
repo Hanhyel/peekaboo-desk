@@ -28,9 +28,10 @@ main {
     width: 460px;
     height: 260px;
     margin: 170px auto;
+    color: white;
 }
 
-header, main {
+header {
     -webkit-text-stroke: 2px white;
     paint-order: stroke fill;
 }
@@ -109,6 +110,7 @@ aside a:hover {
 }
 
 #top-drawer {
+    flex-direction: column;
     top: -24px;
     left: 80px;
     width: 300px;
@@ -155,6 +157,7 @@ figure {
     padding: 8px;
     background: #fffdf8;
     font-size: 0.9rem;
+
 }
 
 article {
@@ -188,6 +191,24 @@ figure img {
 figcaption {
     font-size: 0.8rem;
     margin-top: 4px;
+}
+
+#top-drawer figure {
+    display: flex;
+    background: none;
+}
+#top-drawer figure img {
+    object-fit: contain;
+}
+
+img {
+    transition: scale 0.3s ease;
+    transition: rotate 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+    transform: rotate(-5deg);
 }
 
 .song {
